@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 0 | 2 | 1 | 79 |
-| last60d | 2026-09-30 | 0 | 1 | 0 | 4 | 1 | 79 |
-| 90d | 2026-08-31 | 0 | 2 | 0 | 5 | 1 | 80 |
-| last180d | 2026-06-02 | 0 | 2 | 1 | 6 | 1 | 83 |
-| 360d | 2025-12-04 | 0 | 2 | 4 | 9 | 1 | 83 |
-| last720d | 2024-12-09 | 0 | 2 | 4 | 18 | 8 | 98 |
-
-## Distribution status
-
-Reported by **129** distros on [repology.org](https://repology.org/project/calcurse). **14** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.8.1` | ⚠️ outdated |
-| Debian 14 | `4.8.1` | ⚠️ outdated |
-| Debian 13 | `4.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.8.1` | ⚠️ outdated |
-| Arch | `4.9.1` | ✅ latest |
-| Homebrew | `4.9.1` | ✅ latest |
-| Fedora rawhide | `4.9.1` | ✅ latest |
-| Nix unstable | `4.9.1` | ✅ latest |
-| Void | `4.9.0` | ⚠️ outdated |
-| Alpine edge | `4.8.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.8.2` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 1 | 0 | 2 | 1 | 79 |
+| last60d | 2026-10-01 | 0 | 1 | 0 | 4 | 1 | 79 |
+| 90d | 2026-09-01 | 0 | 2 | 0 | 5 | 1 | 80 |
+| last180d | 2026-06-03 | 0 | 2 | 1 | 6 | 1 | 83 |
+| 360d | 2025-12-05 | 0 | 2 | 4 | 9 | 1 | 83 |
+| last720d | 2024-12-10 | 0 | 2 | 4 | 18 | 8 | 98 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for calcurse lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:16:29Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:49:43Z._
