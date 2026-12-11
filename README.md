@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,323 · **Forks**: 130 · **Open issues**: 397 · **Contributors**: 44
+- **Stars**: 1,324 · **Forks**: 130 · **Open issues**: 397 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 2 | 1 | 8 |
-| last60d | 2026-10-11 | 0 | 1 | 0 | 4 | 1 | 79 |
-| 90d | 2026-09-11 | 0 | 2 | 0 | 5 | 1 | 80 |
-| last180d | 2026-06-13 | 0 | 2 | 1 | 6 | 1 | 83 |
-| 360d | 2025-12-15 | 0 | 2 | 4 | 8 | 1 | 83 |
-| last720d | 2024-12-20 | 0 | 2 | 4 | 18 | 8 | 98 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 2 | 1 | 8 |
+| last60d | 2026-10-12 | 0 | 1 | 0 | 4 | 1 | 79 |
+| 90d | 2026-09-12 | 0 | 2 | 0 | 5 | 1 | 80 |
+| last180d | 2026-06-14 | 0 | 2 | 1 | 6 | 1 | 83 |
+| 360d | 2025-12-16 | 0 | 2 | 4 | 8 | 1 | 83 |
+| last720d | 2024-12-21 | 0 | 2 | 4 | 18 | 8 | 98 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for calcurse lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:52:42Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:00:19Z._
