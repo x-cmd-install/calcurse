@@ -1,23 +1,17 @@
-- repo: debian_13
-  subrepo: trixie/main
+- repo: fedora_45
+  subrepo: updates
   srcname: calcurse
   binnames:
     - calcurse
   visiblename: calcurse
-  version: 4.8.1
-  origversion: 4.8.1-1.3
-  status: outdated
-  maintainers:
-    - fenio@debian.org
-  categories:
-    - utils
-- repo: homebrew
-  srcname: calcurse
-  visiblename: calcurse
   version: 4.9.1
-  origversion: null
+  origversion: 4.9.1-1.fc45
   status: newest
   summary: Text-based personal organizer
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
 - repo: alpine_3_18
   subrepo: community
   srcname: calcurse
@@ -370,6 +364,58 @@
   licenses:
     - BSD-2-Clause
 - repo: alpine_3_24
+  subrepo: community
+  srcname: calcurse
+  binname: calcurse-doc
+  visiblename: calcurse-doc
+  version: 4.8.2
+  origversion: 4.8.2-r1
+  status: outdated
+  summary: A text-based personal organizer (documentation)
+  maintainers:
+    - robertoguimaraes8@gmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: calcurse
+  binname: calcurse
+  visiblename: calcurse
+  version: 4.8.2
+  origversion: 4.8.2-r1
+  status: outdated
+  summary: A text-based personal organizer
+  maintainers:
+    - robertoguimaraes8@gmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: calcurse
+  binname: calcurse-caldav
+  visiblename: calcurse-caldav
+  version: 4.8.2
+  origversion: 4.8.2-r1
+  status: outdated
+  summary: CalDAV synchronization support for calcurse
+  maintainers:
+    - robertoguimaraes8@gmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: calcurse
+  binname: calcurse-dbg
+  visiblename: calcurse-dbg
+  version: 4.8.2
+  origversion: 4.8.2-r1
+  status: outdated
+  summary: A text-based personal organizer (debug symbols)
+  maintainers:
+    - robertoguimaraes8@gmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
   subrepo: community
   srcname: calcurse
   binname: calcurse-doc
@@ -591,6 +637,19 @@
     - fenio@debian.org
   categories:
     - utils
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: calcurse
+  binnames:
+    - calcurse
+  visiblename: calcurse
+  version: 4.8.1
+  origversion: 4.8.1-1.3
+  status: outdated
+  maintainers:
+    - fenio@debian.org
+  categories:
+    - utils
 - repo: debian_14
   subrepo: forky/main
   srcname: calcurse
@@ -773,20 +832,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: updates
-  srcname: calcurse
-  binnames:
-    - calcurse
-  visiblename: calcurse
-  version: 4.9.1
-  origversion: 4.9.1-1.fc45
-  status: newest
-  summary: Text-based personal organizer
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: release
   srcname: calcurse
   binnames:
@@ -879,6 +924,13 @@
   status: outdated
   categories:
     - app-office
+- repo: homebrew
+  srcname: calcurse
+  visiblename: calcurse
+  version: 4.9.1
+  origversion: null
+  status: newest
+  summary: Text-based personal organizer
 - repo: homebrew
   srcname: calcurse
   visiblename: calcurse
@@ -990,9 +1042,9 @@
   srcname: calcurse
   binname: calcurse
   visiblename: calcurse
-  version: 4.9.0
-  origversion: 4.9.0-1
-  status: outdated
+  version: 4.9.1
+  origversion: 4.9.1-1
+  status: newest
   summary: A text-based personal organizer
   licenses:
     - BSD
@@ -1073,6 +1125,17 @@
     - mail@beyermatthias.de
   licenses:
     - BSD-2-Clause
+- repo: nix_stable_26_11
+  srcname: calcurse
+  visiblename: calcurse
+  version: 4.9.1
+  origversion: null
+  status: newest
+  summary: Calendar and scheduling application for the command line
+  maintainers:
+    - mail@beyermatthias.de
+  licenses:
+    - BSD-2-Clause
 - repo: nix_unstable
   srcname: calcurse
   visiblename: calcurse
@@ -1130,7 +1193,7 @@
     - calcurse-lang
   visiblename: calcurse
   version: 4.8.2
-  origversion: 4.8.2-1.6
+  origversion: 4.8.2-1.7
   status: outdated
   summary: Text-based Organizer
   licenses:
@@ -1151,7 +1214,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: calcurse
   binnames:
     - calcurse
@@ -1164,7 +1227,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: calcurse
   binnames:
     - calcurse
@@ -1585,15 +1648,6 @@
   summary: A text-based personal organizer
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q62851771
-  visiblename: Calcurse
-  version: 4.8.2
-  origversion: null
-  status: outdated
-  summary: text-based calendar and scheduling application
-  licenses:
-    - 2-clause BSD License
 - repo: yacp
   srcname: calcurse
   binnames:
